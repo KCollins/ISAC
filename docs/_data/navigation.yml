@@ -1,0 +1,17 @@
+# Sidebar order. Each page's own headings are nested under it automatically.
+- title: About
+  url: /about/
+  toc: false
+- title: Materials
+  url: /materials/
+- title: Build
+  url: /build/
+- title: Quality and Testing
+  url: /testing/
+- title: Deployment Protocol
+  url: /deploy/
+- title: Data
+  url: /data/
+# - title: Archive
+#   url: /archive/
+#   toc: false   # the Archive page has its own contents list
