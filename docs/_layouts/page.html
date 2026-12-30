@@ -16,8 +16,8 @@ layout: default
       {{ content }}
       <!-- {%- comment -%} Authors, license, and feedback links: same place on every page (rules R-1, V-16) {%- endcomment -%} -->
       <footer class="page-info">
-        <!-- <p><strong>Authors:</strong> {{ page.authors | default: site.default_authors | escape }}</p> -->
-        <!-- <p><strong>License:</strong> {% if site.license_url %}<a href="{{ site.license_url }}">{{ site.license | escape }}</a>{% else %}{{ site.license | default: "to be decided" | escape }}{% endif %}, except where a page credits another source</p> -->
+        <p><strong>Authors:</strong> {{ page.authors | default: site.default_authors | escape }}</p>
+        <p><strong>License:</strong> {% if site.license_url %}<a href="{{ site.license_url }}">{{ site.license | escape }}</a>{% else %}{{ site.license | default: "to be decided" | escape }}{% endif %}, except where a page credits another source.</p>
         <p>
           <a href="{{ site.repo_url }}/edit/main/docs/{{ page.path }}">Edit this page on GitHub</a>
           · <a href="{{ site.repo_url }}/issues/new/choose">Report a problem</a>
