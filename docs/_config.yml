@@ -27,6 +27,7 @@ url: "https://kcollins.github.io" # the base hostname & protocol for your site, 
 
 default_authors: "Forsch, Collins."
 repo_url: "https://github.com/KCollins/ISAC"
+license: "CERN-OHL-W-2.0"
 license_url: "https://github.com/KCollins/ISAC/blob/main/LICENSE.txt"
 
 # Build settings
