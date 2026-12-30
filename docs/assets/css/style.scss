@@ -1,11 +1,51 @@
 ---
 ---
 
+$content-width: 1100px;   // must come before the import to widen Minima's layout
 @import "{{ site.theme }}";
+
 .site-title::before {
 	content: url("https://kcollins.github.io/OpenOBS-328/assets/images/favicon1.png");
 	display: inline-block;
 	position: relative;
 	width: 38px;
 	top: 5px;
+}
+
+/* ---- Sidebar table of contents ---- */
+.doc-layout {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.sidebar {
+  flex: 0 0 200px;
+  position: sticky;
+  top: 1rem;
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  font-size: 0.95rem;
+  border-right: 1px solid #e8e8e8;
+  padding-right: 1rem;
+
+  .sidebar-title { font-weight: bold; margin-bottom: 0.5rem; }
+  ol { margin-left: 1.2rem; }
+  a.active { font-weight: bold; color: #111; }
+}
+
+.doc-content {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 800px) {
+  .doc-layout { flex-direction: column; }
+  .sidebar {
+    position: static;
+    max-height: none;
+    border-right: none;
+    border-bottom: 1px solid #e8e8e8;
+    padding-bottom: 1rem;
+  }
 }
