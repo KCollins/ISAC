@@ -5,13 +5,13 @@ permalink: /build/
 ---
 ## Introduction
 {:.no_toc}
-This guide covers build steps for component parts
+This guide covers build steps for component parts.
 
 
-## Table of Contents 
+<!-- ## Table of Contents 
 {:.no_toc}
 * TOC
-{:toc}
+{:toc} -->
 
 ## Drogue Assembly
 
