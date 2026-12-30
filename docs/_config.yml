@@ -25,6 +25,10 @@ baseurl: "/ISAC/" # the subpath of your site, e.g. /blog
 domain: kcollins.github.io
 url: "https://kcollins.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 
+default_authors: "Forsch, Collins."
+repo_url: "https://github.com/KCollins/ISAC"
+license_url: "https://github.com/KCollins/ISAC/blob/main/LICENSE.txt"
+
 # Build settings
 theme: minima
 markdown: kramdown
