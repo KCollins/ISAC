@@ -7,9 +7,11 @@ permalink: /materials/
 {:.no_toc}
 The parts cost of ISAC varies based on how many modules you're installing. This documentation is a work in progress. Most of these tools can be found at makerspaces. We conducted much of this build at [think[box]](https://thinkbox.case.edu) at CWRU.
 
-## Table of Contents 
+
+<!-- ## Table of Contents 
+{:.no_toc}
 * TOC
-{:toc}
+{:toc} -->
 
 
 ## Tools & Materials
